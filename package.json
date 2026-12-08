@@ -1,0 +1,1 @@
+{"name":"sequelize-practice","version":"1.0.0","private":true,"scripts":{"start":"node demo.js"},"dependencies":{"sequelize":"^6.37.0","sqlite3":"^5.1.7"}}
